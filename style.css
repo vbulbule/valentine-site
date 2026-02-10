@@ -47,18 +47,19 @@ body {
 .popup {
     width: 420px;
     padding: 40px;
-    border-radius: 20px;
     text-align: center;
     position: relative;
 
-    /* Glass effect */
-    background: rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background: transparent;      /* fully transparent */
+    backdrop-filter: none;       /* remove glass blur */
+    border: none;                /* remove card border */
+    box-shadow: none;            /* remove card shadow */
 
-    border: 1px solid rgba(255, 255, 255, 0.3);
-    box-shadow: 0 15px 35px rgba(0,0,0,0.35);
     color: white;
+}
+.popup h1,
+.popup h2 {
+    text-shadow: 0 4px 15px rgba(0,0,0,0.85);
 }
 
 
@@ -202,3 +203,4 @@ button {
         object-fit: cover;
     }
 }
+
